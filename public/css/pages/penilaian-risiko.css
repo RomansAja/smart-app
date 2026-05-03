@@ -1,0 +1,145 @@
+
+/* =========================
+   RISK ASSESSMENT TABLE ONLY
+========================= */
+.risk-assessment-table thead tr.group-header th {
+    background: #f8fafc;
+    color: #334155;
+    font-size: 12px;
+    text-align: center;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.risk-assessment-table thead tr.sub-header th {
+    background: #ffffff;
+    color: #64748b;
+    font-size: 11px;
+    text-align: center;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* grouping color indicator */
+.risk-assessment-table .group-inherent {
+    border-bottom: 2px solid rgba(59, 130, 246, 0.5); /* soft blue */
+}
+
+.risk-assessment-table .group-residual {
+    border-bottom: 2px solid rgba(249, 115, 22, 0.5); /* soft orange */
+}
+
+/* number + score center ONLY for this table */
+.risk-assessment-table td:nth-child(1),
+.risk-assessment-table td:nth-child(3),
+.risk-assessment-table td:nth-child(4),
+.risk-assessment-table td:nth-child(5),
+.risk-assessment-table td:nth-child(6),
+.risk-assessment-table td:nth-child(7),
+.risk-assessment-table td:nth-child(8),
+.risk-assessment-table th {
+    text-align: center;
+}
+
+/* emphasize score columns */
+.risk-assessment-table td:nth-child(5),
+.risk-assessment-table td:nth-child(8) {
+    font-weight: 600;
+    color: #334155;
+}
+
+.risk-assessment-table tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.risk-assessment-table tbody tr:nth-child(even) {
+    background: #fcfcfc;
+}
+
+/* versi mobile */
+/* =========================
+   RISK CARD (MOBILE ONLY COMPONENT)
+========================= */
+
+.risk-card {
+    position: relative;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+/* HEADER */
+.risk-card__header {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.risk-card__no {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.risk-card__title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+/* BLOCK */
+.risk-card__block {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.risk-card__block-title {
+    font-size: 11px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+/* GRID */
+.risk-card__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+/* SCORE */
+.risk-card__score {
+    font-weight: 600;
+    color: #0f172a;
+}
+
+/* META */
+.risk-card__meta {
+    font-size: 13px;
+}
+
+.risk-card__meta div {
+    padding: 6px 0;
+    border-bottom: 1px dashed #f1f5f9;
+}
+
+/* LABEL */
+.risk-card__label {
+    font-weight: 600;
+    color: #475569;
+    margin-right: 4px;
+}
+
+/* ACTION */
+.risk-card__action {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}

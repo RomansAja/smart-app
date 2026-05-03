@@ -1,0 +1,49 @@
+.checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #334155;
+}
+
+/* hide default checkbox */
+.checkbox-wrapper input[type="checkbox"] {
+    display: none;
+}
+
+/* custom box */
+.checkbox-custom {
+    width: 18px;
+    height: 18px;
+    border-radius: 6px;
+    border: 1px solid #e2e8f0;
+    background: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: all 0.2s ease;
+}
+
+/* checked state */
+.checkbox-wrapper input[type="checkbox"]:checked + .checkbox-custom {
+    background: linear-gradient(135deg, #0097e6, #3f5f99);
+    border-color: transparent;
+}
+
+/* check icon */
+.checkbox-custom::after {
+    content: "";
+    width: 5px;
+    height: 9px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    opacity: 0;
+}
+
+.checkbox-wrapper input[type="checkbox"]:checked + .checkbox-custom::after {
+    opacity: 1;
+}

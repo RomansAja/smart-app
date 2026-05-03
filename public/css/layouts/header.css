@@ -1,0 +1,31 @@
+/* =========================
+   HEADER
+========================= */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+    padding: 16px 20px;
+
+    background: #ffffff;
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.page-title h1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1e293b;
+    margin: 0;
+}
+
+.page-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #64748b;
+    margin-top: 4px;
+}

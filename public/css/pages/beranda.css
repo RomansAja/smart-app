@@ -1,0 +1,95 @@
+/* KPI GRID */
+.dashboard-kpi {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.kpi-card {
+    background: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.kpi-title {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.kpi-value {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* COLORS */
+.kpi-card.danger .kpi-value { color: #d63031; }
+.kpi-card.warning .kpi-value { color: #e1a200; }
+.kpi-card.success .kpi-value { color: #1e9e5a; }
+
+/* GRID */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    font-family: 'Inter', sans-serif;
+}
+
+.card.full {
+    grid-column: 1 / -1;
+}
+
+/* QUICK ACTION */
+.quick-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+/* ACTIVITY */
+.activity-list {
+    margin-top: 10px;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 0;
+    font-size: 13px;
+    color: #475569;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    background: #0097e6;
+    border-radius: 50%;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .dashboard-kpi {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-actions {
+        flex-direction: column;
+    }
+}

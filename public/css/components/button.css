@@ -1,0 +1,84 @@
+/* =========================
+   BUTTON
+========================= */
+.btn-primary {
+    background: linear-gradient(135deg, #0097e6, #3f5f99);
+    color: white;
+
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: none;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #45a049;
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+.btn-secondary {
+    background: #f1f5f9;
+    color: #334155;
+
+    padding: 8px 14px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+
+    font-size: 13px;
+    font-weight: 500;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    text-decoration: none;   /* 🔥 penting */
+    display: inline-flex;    /* biar behave seperti button */
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-secondary:hover {
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+.btn-secondary:active {
+    transform: scale(0.97);
+}
+
+.btn-edit {
+    background-color: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-delete {
+    background-color: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    background-color: #2980b9;
+}
+
+.btn-edit:active {
+    transform: scale(0.97);
+}
+
+.btn-delete:hover {
+    background-color: #c0392b;
+}

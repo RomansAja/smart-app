@@ -1,0 +1,11 @@
+.container {
+    padding: 40px 20px 20px 20px;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 40px 0px 0px 0px;
+        width: 100%;
+    }
+}

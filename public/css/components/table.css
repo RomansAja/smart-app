@@ -1,0 +1,150 @@
+/* =========================
+   TABLE WRAPPER
+========================= */
+.table-wrapper {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* =========================
+   TABLE BASE
+========================= */
+.generic-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+}
+
+.generic-table thead {
+    background: #f8fafc;
+    color: #64748b;
+}
+
+.generic-table th {
+    padding: 14px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.generic-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+/* =========================
+   ROW STYLE
+========================= */
+.generic-table tbody tr {
+    transition: all 0.2s ease;
+}
+
+.generic-table tbody tr:hover {
+    background: #f1f5f9;
+}
+
+.generic-table tbody tr:nth-child(even) {
+    background: #fcfcfc;
+}
+
+/* =========================
+   NUMBER COLUMN
+========================= */
+.generic-table td.no {
+    font-weight: bold;
+    color: #2c4a7a;
+}
+
+/* =========================
+   BADGE RISIKO
+========================= */
+.badge {
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 12px;
+    display: inline-block;
+}
+
+/* Tingkat Risiko */
+.badge-high {
+    background: #ffe5e5;
+    color: #d63031;
+}
+
+.badge-medium {
+    background: #fff4d6;
+    color: #e1a200;
+}
+
+.badge-low {
+    background: #e6f7ec;
+    color: #1e9e5a;
+}
+
+/* Status */
+.badge-process {
+    background: #e3efff;
+    color: #2f6fed;
+}
+
+.badge-warning {
+    background: #fff0e6;
+    color: #ff7a00;
+}
+
+.badge-success {
+    background: #e6f9f0;
+    color: #00a86b;
+}
+
+.badge-done {
+    background: #f0f0f0;
+    color: #666;
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+.progress {
+    background: #f0f0f0;
+    border-radius: 10px;
+    height: 8px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* warna progress */
+.progress-red {
+    background: #ff4d4f;
+}
+
+.progress-yellow {
+    background: #f7b500;
+}
+
+.progress-green {
+    background: #28a745;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    .generic-table th,
+    .generic-table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
